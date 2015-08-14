@@ -1,1 +1,2 @@
-Welcome to the XCP wiki!
+## Releases
+* 1.2
