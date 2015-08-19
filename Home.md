@@ -9,7 +9,7 @@ Here is some info.
  - [[Stage]]
  - [[Activity]]
  - [[Status]]
- - [[rileSet]]
+ - [[ruleSet]]
 
 ## Releases
 * [[v1.2]]
