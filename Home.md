@@ -3,7 +3,7 @@ Here is some info.
 
 
 ## Instructions
-* [[flow]]
+* [[Flow-Manager]]
 
 ## Releases
 * [[v1.2]]
