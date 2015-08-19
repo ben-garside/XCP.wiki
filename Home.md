@@ -1,7 +1,3 @@
-## XCP
-Here is some info.
-
-
 ## Instructions
 * [[Flow-Manager]]
 
