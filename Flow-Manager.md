@@ -35,5 +35,6 @@ The above screenshot shows two rules have been set up for a ruleSet for the stag
 
 If a user moves an item from `10:10` to `10:20`, it would match both of these rules so would it maintain assignment or release? As previously mentioned: 
 > if both a wildcard stage and a specific stage are defined the specific rule will be preferred
+
 So the second rule would be used and the assignment would be released 
 
